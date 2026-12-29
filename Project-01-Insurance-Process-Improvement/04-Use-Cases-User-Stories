@@ -1,1 +1,121 @@
+# Use Cases and User Stories
 
+## Project
+Insurance Customer Onboarding Process Improvement
+
+**Company:** Atlantic Shield Insurance (Fictional)
+
+## 1. Purpose
+
+This document describes how employees and supervisors would use a centralized application tracking process.
+
+The use cases and user stories are based on the simulated business findings and preliminary requirements.
+
+## 2. Users
+
+| User | Main responsibility |
+|---|---|
+| Processing Employee | Review applications and update their status. |
+| Supervisor | Monitor applications and identify delays or urgent cases. |
+| Management | Review application activity and performance reports. |
+
+## 3. Use Cases
+
+### UC-001: Create an Application Record
+
+**User:** Processing Employee
+
+**Goal:** Add a new application to the central tracking process.
+
+**Basic steps:**
+1. Employee receives an application.
+2. Employee creates an application record.
+3. Employee enters the application details.
+4. The application receives an ID.
+5. The status is set to Application Received.
+
+**Expected result:** The application can be found in the central tracking process.
+
+### UC-002: Update Application Status
+
+**User:** Processing Employee
+
+**Goal:** Keep the application status current.
+
+**Basic steps:**
+1. Employee opens an application record.
+2. Employee reviews the current status.
+3. Employee selects the correct next status.
+4. Employee saves the update.
+
+**Expected result:** The application record shows its current status.
+
+### UC-003: Track Missing Customer Information
+
+**User:** Processing Employee
+
+**Goal:** Identify applications waiting for customer information.
+
+**Basic steps:**
+1. Employee reviews an application.
+2. Employee finds that information is missing.
+3. Employee records the missing information request.
+4. Employee changes the status to Awaiting Customer Information.
+5. Employee records follow-up activity when it occurs.
+
+**Expected result:** Employees and supervisors can identify applications waiting for customer information.
+
+### UC-004: Review Pending and Overdue Applications
+
+**User:** Supervisor
+
+**Goal:** Find applications that may need attention.
+
+**Basic steps:**
+1. Supervisor opens the application tracking view.
+2. Supervisor reviews application statuses.
+3. Supervisor checks the SLA status.
+4. Supervisor identifies overdue or at-risk applications.
+5. Supervisor decides whether follow-up or escalation is needed.
+
+**Expected result:** Supervisors have a clearer view of applications that need attention.
+
+### UC-005: Review Application Reports
+
+**User:** Management
+
+**Goal:** Review application activity and processing performance.
+
+**Basic steps:**
+1. Management opens the reporting view.
+2. Management reviews completed applications.
+3. Management reviews pending and overdue applications.
+4. Management reviews processing-time information, if available.
+
+**Expected result:** Management can review more than the number of completed applications.
+
+## 4. User Stories
+
+| ID | User story | Priority |
+|---|---|---|
+| US-001 | As a processing employee, I want to record each application in one place so that I can find and track it. | High |
+| US-002 | As a processing employee, I want to update an application's status so that its progress is clear. | High |
+| US-003 | As a processing employee, I want to record when customer information is missing so that the application can be followed up. | High |
+| US-004 | As a supervisor, I want to see pending applications so that I can monitor the workload. | High |
+| US-005 | As a supervisor, I want to identify overdue applications so that I can review delays. | High |
+| US-006 | As a supervisor, I want to identify urgent applications so that I can decide which cases need attention first. | Medium |
+| US-007 | As management, I want to review application reports so that I can better understand onboarding activity. | Medium |
+
+## 5. Items to Confirm
+
+The following details still need business review:
+
+- What makes an application urgent?
+- Does the three-business-day target pause while waiting for customer information?
+- How often should employees follow up with customers?
+- Who is responsible for escalation?
+- Which reports does management need?
+
+## 6. Project Note
+
+Atlantic Shield Insurance is a fictional company used for this portfolio exercise. The findings and requirements are simulated. These use cases and user stories are proposed examples, not approved system specifications.
