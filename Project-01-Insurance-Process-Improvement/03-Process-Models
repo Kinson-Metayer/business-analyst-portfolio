@@ -7,35 +7,37 @@ Insurance Customer Onboarding Process Improvement
 
 ## 1. Purpose
 
-This diagram shows the current application handling process based on the simulated case study.
+This diagram shows how applications are currently handled based on the simulated business findings.
 
-## 2. Current Process
+## 2. Current Process Diagram
 
 ```mermaid
 flowchart TD
     A([Application Received]) --> B[Employee Reviews Application]
     B --> C{Is Information Missing?}
-    C -- Yes --> D[Employee Contacts Customer]
+    C -->|Yes| D[Employee Contacts Customer by Email]
     D --> E[Application Stored in Shared Folder]
     E --> F[Employee Tracks Application in Spreadsheet]
-    C -- No --> G[Employee Continues Processing]
+    C -->|No| G[Employee Continues Processing]
     F --> G
-    G --> H[Application Reaches an Outcome]
+    G --> H([Application Reaches an Outcome])
 ```
 
 ## 3. Current Process Issues
 
-- Employees use separate spreadsheets to track applications.
-- Customer communication takes place through email.
-- Applications waiting for information are stored in a shared folder.
-- Employees manage their own application lists.
-- Supervisors have limited visibility into pending and overdue applications.
-- There is no consistent escalation process.
+| Area | Problem |
+|---|---|
+| Tracking | Employees use separate spreadsheets. |
+| Communication | Employees use email to contact customers. |
+| Missing information | Incomplete applications are stored in a shared folder. |
+| Prioritization | There is no formal triage process. |
+| Visibility | Supervisors have limited consolidated visibility. |
+| Escalation | There is no consistent escalation process. |
 
-## 4. Process Limitations
+## 4. Business Impact
 
-The current process makes it difficult to see the status of all applications, identify delays early, and monitor follow-up activity.
+The current process makes it difficult for supervisors to identify pending applications, monitor delays, and see which applications need attention.
 
 ## 5. Project Note
 
-Atlantic Shield Insurance is a fictional company used for this portfolio exercise. The process is based on simulated business findings and may need further validation.
+Atlantic Shield Insurance is a fictional company used for this portfolio exercise. This diagram represents a proposed view of the current process based on simulated findings. The exact workflow still needs validation.
