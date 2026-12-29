@@ -1,1 +1,161 @@
+# Jira Product Backlog
 
+## Project
+Insurance Customer Onboarding Process Improvement
+
+**Company:** Atlantic Shield Insurance (Fictional)
+
+## 1. Purpose
+
+This backlog organizes the proposed work needed to improve application tracking.
+
+Each item is based on a user story from the Use Cases and User Stories document.
+
+The backlog is a planning example. It has not been entered into a live Jira project.
+
+## 2. Backlog Items
+
+| Issue ID | User Story | Work Item | Priority |
+|---|---|---|---|
+| AS-001 | US-001 | Create a central application record. | High |
+| AS-002 | US-002 | Allow employees to update application status. | High |
+| AS-003 | US-003 | Record missing customer information and follow-up activity. | High |
+| AS-004 | US-004 | Provide supervisors with a view of pending applications. | High |
+| AS-005 | US-005 | Identify applications that are overdue. | High |
+| AS-006 | US-006 | Provide a way to flag and review urgent applications. | Medium |
+| AS-007 | US-007 | Provide reports on application activity and processing time. | Medium |
+
+## 3. Detailed Backlog Items
+
+### AS-001: Create a Central Application Record
+
+**Type:** Story  
+**Priority:** High  
+**Related User Story:** US-001
+
+**Description:**  
+Employees need one place to record and find applications instead of using separate spreadsheets.
+
+**Acceptance Criteria:**
+- An employee can create an application record.
+- Each record has a unique application ID.
+- Required application details can be entered.
+- The record can be found after it is saved.
+
+### AS-002: Update Application Status
+
+**Type:** Story  
+**Priority:** High  
+**Related User Story:** US-002
+
+**Description:**  
+Employees need to update application statuses as work progresses.
+
+**Acceptance Criteria:**
+- An employee can view the current status.
+- An employee can select an available status.
+- The updated status is saved.
+- The current status is visible when the record is reopened.
+
+### AS-003: Track Missing Customer Information
+
+**Type:** Story  
+**Priority:** High  
+**Related User Story:** US-003
+
+**Description:**  
+Employees need to identify applications waiting for customer information and record follow-up activity.
+
+**Acceptance Criteria:**
+- An employee can mark an application as Awaiting Customer Information.
+- The employee can record the date information was requested.
+- The employee can record follow-up activity.
+- The application remains visible while waiting for information.
+
+### AS-004: View Pending Applications
+
+**Type:** Story  
+**Priority:** High  
+**Related User Story:** US-004
+
+**Description:**  
+Supervisors need a consolidated view of pending applications.
+
+**Acceptance Criteria:**
+- Supervisors can view pending applications.
+- Applications display their current status.
+- Supervisors can identify the assigned employee.
+- The view can be used to review the current workload.
+
+### AS-005: Identify Overdue Applications
+
+**Type:** Story  
+**Priority:** High  
+**Related User Story:** US-005
+
+**Description:**  
+Supervisors need to identify applications that have passed the three-business-day target.
+
+**Acceptance Criteria:**
+- The system displays an SLA status for each applicable application.
+- Applications past the confirmed target are identified as overdue.
+- Supervisors can find overdue applications.
+- The business rule for pausing the target while waiting for customer information must be confirmed before implementation.
+
+### AS-006: Flag Urgent Applications
+
+**Type:** Story  
+**Priority:** Medium  
+**Related User Story:** US-006
+
+**Description:**  
+Supervisors need a consistent way to identify applications that require urgent attention.
+
+**Acceptance Criteria:**
+- An application can be marked as urgent.
+- The urgent flag is visible to supervisors.
+- Supervisors can review urgent applications.
+- The business must define the criteria for urgent applications.
+
+### AS-007: Review Application Reports
+
+**Type:** Story  
+**Priority:** Medium  
+**Related User Story:** US-007
+
+**Description:**  
+Management needs more information about application activity and processing performance.
+
+**Acceptance Criteria:**
+- A report shows completed applications.
+- A report shows pending applications.
+- A report identifies overdue applications.
+- Processing-time reporting is available when the required dates are recorded.
+
+## 4. Suggested Backlog Order
+
+The following order is a proposed starting point for planning.
+
+| Order | Issue ID | Work Item |
+|---:|---|---|
+| 1 | AS-001 | Create a central application record. |
+| 2 | AS-002 | Update application status. |
+| 3 | AS-003 | Track missing information and follow-ups. |
+| 4 | AS-004 | View pending applications. |
+| 5 | AS-005 | Identify overdue applications. |
+| 6 | AS-006 | Flag urgent applications. |
+| 7 | AS-007 | Review application reports. |
+
+## 5. Open Questions Before Development
+
+- Which application fields are required?
+- What are the approved application statuses?
+- How is the three-business-day target calculated?
+- Does the target pause while waiting for customer information?
+- What qualifies as an urgent application?
+- Who can change an application's priority?
+- Which reports does management need?
+
+## 6. Project Note
+
+Atlantic Shield Insurance is a fictional company used for this portfolio exercise. The backlog is a proposed planning document based on simulated findings and requirements. Issue IDs are examples, not actual Jira ticket numbers.
