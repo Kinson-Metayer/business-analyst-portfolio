@@ -1,0 +1,42 @@
+
+# Business Requirements Register
+
+## Project: Insurance Customer Onboarding Process Improvement
+
+| ID | Business Requirement | Priority |
+|---|---|---|
+| BR-001 | The business needs one central place to record and track applications. | High |
+| BR-002 | Employees need a consistent way to identify applications that require urgent attention. | Medium |
+| BR-003 | The business needs a way to track applications waiting for customer information and monitor follow-ups. | High |
+| BR-004 | Supervisors need to see application statuses, pending work, and applications that may be overdue. | High |
+| BR-005 | Management needs reports that show more than the number of completed applications. | Medium |
+
+## Business Rules
+
+| ID | Business Rule |
+|---|---|
+| RULE-001 | The scenario has a three-business-day processing target. |
+| RULE-002 | Applications waiting for customer information must remain identifiable. |
+| RULE-003 | Each application should have a clear status. |
+| RULE-004 | Applications that exceed the processing target should be easy to identify. |
+| RULE-005 | An application should only be marked as an active customer after the required onboarding steps are complete. |
+
+## Possible Reports
+
+| Report | Purpose |
+|---|---|
+| Average Processing Time | Shows how long applications take to process. |
+| Overdue Applications | Shows applications that exceed the processing target. |
+| Applications Waiting for Information | Shows incomplete applications. |
+| Completed Applications | Shows the number of applications completed. |
+| Follow-Up Tracking | Helps identify applications that need customer contact. |
+
+## Items to Confirm
+
+- How is the three-business-day target calculated?
+- Does the processing clock stop while waiting for customer information?
+- What makes an application urgent?
+- How often should employees follow up?
+- What information should management see in reports?
+
+*Note: These are preliminary requirements and proposed business rules based on the simulated exercise. They have not been approved by actual stakeholders.*
