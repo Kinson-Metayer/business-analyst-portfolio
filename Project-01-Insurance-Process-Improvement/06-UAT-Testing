@@ -1,1 +1,78 @@
+# User Acceptance Testing (UAT) Test Cases
 
+## Project
+Insurance Customer Onboarding Process Improvement
+
+**Company:** Atlantic Shield Insurance (Fictional)
+
+## 1. Purpose
+
+The purpose of UAT is to check whether the proposed application tracking process meets the needs of employees and supervisors.
+
+These test cases are based on the user stories and acceptance criteria in the project backlog.
+
+## 2. Test Scope
+
+The tests cover:
+
+- Creating an application record
+- Updating application status
+- Recording missing customer information
+- Viewing pending applications
+- Identifying overdue applications
+- Flagging urgent applications
+- Reviewing application reports
+
+## 3. Test Cases
+
+| Test ID | Related Backlog Item | Test Scenario | Expected Result |
+|---|---|---|---|
+| UAT-001 | AS-001 | Create a new application record. | The record is saved and has a unique application ID. |
+| UAT-002 | AS-001 | Search for a saved application. | The correct application record is displayed. |
+| UAT-003 | AS-002 | Change an application's status. | The new status is saved and displayed. |
+| UAT-004 | AS-003 | Mark an application as waiting for customer information. | The status changes to Awaiting Customer Information. |
+| UAT-005 | AS-003 | Record a customer information request date. | The request date is saved on the application record. |
+| UAT-006 | AS-003 | Record a follow-up activity. | The follow-up activity is saved and can be reviewed. |
+| UAT-007 | AS-004 | Open the supervisor pending application view. | Pending applications are displayed with their current statuses. |
+| UAT-008 | AS-005 | Review an application that has passed the three-business-day target. | The application is identified as overdue using the approved SLA rule. |
+| UAT-009 | AS-006 | Mark an application as urgent. | The urgent flag is saved and visible to the supervisor. |
+| UAT-010 | AS-007 | Open the application report. | The report displays the available application activity and processing information. |
+
+## 4. Test Execution Record
+
+Use this table when testing is performed.
+
+| Test ID | Actual Result | Status | Tester | Date |
+|---|---|---|---|---|
+| UAT-001 | Not tested | Not Run | — | — |
+| UAT-002 | Not tested | Not Run | — | — |
+| UAT-003 | Not tested | Not Run | — | — |
+| UAT-004 | Not tested | Not Run | — | — |
+| UAT-005 | Not tested | Not Run | — | — |
+| UAT-006 | Not tested | Not Run | — | — |
+| UAT-007 | Not tested | Not Run | — | — |
+| UAT-008 | Not tested | Not Run | — | — |
+| UAT-009 | Not tested | Not Run | — | — |
+| UAT-010 | Not tested | Not Run | — | — |
+
+## 5. UAT Status Definitions
+
+| Status | Meaning |
+|---|---|
+| Not Run | Testing has not started. |
+| Pass | The actual result matches the expected result. |
+| Fail | The actual result does not match the expected result. |
+| Blocked | Testing cannot continue because something is missing or unavailable. |
+
+## 6. Items to Confirm Before Testing
+
+- The final list of application statuses.
+- Required fields for a new application.
+- The rules for calculating the three-business-day target.
+- The definition of an urgent application.
+- The reports management expects to receive.
+- The system or tool that will be used for testing.
+
+## 7. Project Note
+
+Atlantic Shield Insurance is a fictional company used for this portfolio exercise. These are proposed UAT test cases. No live system has been built or tested, and no test has been marked as passed.
