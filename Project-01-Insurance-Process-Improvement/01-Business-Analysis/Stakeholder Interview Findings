@@ -1,0 +1,57 @@
+# Stakeholder Interview Findings
+
+## Interview Details
+
+- **Stakeholder:** Operations Director
+- **Project:** Insurance Customer Onboarding Process Improvement
+- **Interview Type:** Simulated discovery exercise
+
+## Interview Questions
+
+1. What applications and systems are currently used during customer onboarding?
+2. Where are the biggest delays or problems in the current process?
+3. How do employees track applications that need more customer information?
+4. Is there a process for identifying applications that need urgent attention?
+5. Is there a time limit for reviewing and completing applications?
+6. How does management measure the success of the onboarding process?
+7. What is the most important problem this project should solve?
+
+## Key Findings
+
+| Area | Finding |
+|---|---|
+| Application tracking | Employees use separate Excel spreadsheets. |
+| Customer communication | Employees use email. |
+| Missing information | Incomplete applications are stored in a shared folder. |
+| Application ownership | Employees manage their own application lists. |
+| Urgent applications | There is no formal process for prioritizing urgent applications. |
+| Processing target | The scenario includes a three-business-day target. |
+| Delays | Applications waiting for customer information can remain open for a week or longer. |
+| Escalation | There is no consistent escalation process. |
+| Reporting | Monthly reporting mainly counts completed applications. |
+
+## Main Problem Identified
+
+The Operations Director identified centralized application tracking as the highest priority.
+
+Employees maintain separate spreadsheets, making it difficult for supervisors to see which applications are pending, overdue, or waiting for customer information.
+
+A central tracking process could make it easier to identify delays and manage follow-ups.
+
+## Other Problems Found
+
+1. Supervisors have limited visibility into application progress.
+2. Employees do not follow a formal process for prioritizing urgent applications.
+3. Follow-up activity is difficult to monitor across separate spreadsheets and emails.
+4. The three-business-day target is not formally monitored.
+5. Management has limited information about processing delays.
+
+## Questions Still Needing Answers
+
+- Does the three-day clock stop when an application is waiting for customer information?
+- How often should employees follow up with customers?
+- How many follow-ups should happen before an application is closed?
+- Who should handle urgent or overdue applications?
+- What reports does management need?
+
+*Note: This document records a simulated interview for a fictional company. It does not represent an actual stakeholder interview.*
