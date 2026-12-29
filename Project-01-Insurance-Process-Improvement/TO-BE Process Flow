@@ -1,0 +1,66 @@
+# TO-BE Process Flow
+
+## Project
+Insurance Customer Onboarding Process Improvement
+
+**Company:** Atlantic Shield Insurance (Fictional)
+
+## 1. Purpose
+
+This diagram shows a proposed application process using centralized tracking, consistent statuses, and better supervisor visibility.
+
+## 2. Proposed Process Diagram
+
+```mermaid
+flowchart TD
+    A([Application Received]) --> B[Create Central Application Record]
+    B --> C[Assign Application to Employee]
+    C --> D[Review Application]
+    D --> E{Is Information Missing?}
+    E -->|Yes| F[Record Missing Information]
+    F --> G[Set Status: Awaiting Customer Information]
+    G --> H[Contact Customer]
+    H --> I[Record Follow-Up Activity]
+    I --> J[Review for Customer Response]
+    J --> K{Information Received?}
+    K -->|No| I
+    K -->|Yes| L[Update Application Status]
+    E -->|No| L
+    L --> M[Continue Application Review]
+    M --> N[Record Application Outcome]
+    N --> O([Process Complete])
+    B --> P[Supervisor Monitors Application Status]
+    P --> Q[Review Pending and Overdue Applications]
+```
+
+## 3. Proposed Improvements
+
+| Current Process | Proposed Process |
+|---|---|
+| Separate employee spreadsheets | Central application tracking |
+| Employees manage separate lists | Shared application visibility |
+| Missing information stored in a shared folder | Missing information recorded on the application |
+| No formal triage process | Consistent priority identification |
+| Limited supervisor visibility | Supervisor view of pending and overdue applications |
+| Limited reporting | Reports on application activity and processing time |
+
+## 4. Expected Benefits
+
+- Employees can find application records in one place.
+- Application statuses are easier to track.
+- Missing information and follow-ups are visible.
+- Supervisors can identify applications that need attention.
+- Management can review more useful application information.
+
+## 5. Items to Confirm
+
+- Who assigns applications to employees?
+- What information is required when creating a record?
+- How is application priority determined?
+- Does the three-business-day target pause while waiting for customer information?
+- Who handles escalations?
+- What conditions allow an application to be closed?
+
+## 6. Project Note
+
+Atlantic Shield Insurance is a fictional company used for this portfolio exercise. This is a proposed future process, not a live system or an approved company workflow. The process needs stakeholder review before implementation.
