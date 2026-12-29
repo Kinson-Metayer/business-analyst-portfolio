@@ -1,0 +1,47 @@
+# AS-IS vs. TO-BE Process Analysis
+
+## Project
+Insurance Customer Onboarding Process Improvement
+
+**Company:** Atlantic Shield Insurance (Fictional)
+
+## 1. Purpose
+
+Compare the current application process with the proposed improvements.
+
+## 2. Process Comparison
+
+| Area | Current Process | Proposed Process |
+|---|---|---|
+| Tracking | Separate spreadsheets | Central tracking |
+| Missing information | Shared folder | Recorded on application |
+| Follow-up | Managed through email | Recorded and tracked |
+| Status | Individual tracking | Consistent statuses |
+| Visibility | Limited supervisor view | Shared view of applications |
+| Reporting | Completed application counts | Pending, overdue, and processing-time reports |
+
+## 3. Main Process Gaps
+
+1. **Tracking:** No central location for application records.
+2. **Follow-up:** No consistent way to track missing information and customer follow-ups.
+3. **Visibility:** Supervisors cannot easily see all pending and overdue applications.
+4. **Prioritization:** Employees use their own judgment to identify urgent applications.
+5. **Reporting:** Management has limited information about processing delays.
+
+## 4. Expected Benefits
+
+The proposed process could improve application tracking, follow-up, supervisor visibility, and management reporting.
+
+These benefits have not been measured because the proposed process has not been implemented.
+
+## 5. Items to Confirm
+
+- Urgency criteria
+- Three-business-day target rules
+- Follow-up frequency
+- Escalation ownership
+- Required management reports
+
+## 6. Project Note
+
+Atlantic Shield Insurance is fictional. This analysis uses simulated findings and proposed improvements.
