@@ -1,84 +1,41 @@
+# AS-IS Process Flow
 
+## Project
+Insurance Customer Onboarding Process Improvement
 
-# Application Lifecycle and Status Definitions
+**Company:** Atlantic Shield Insurance (Fictional)
 
-## Project: Insurance Customer Onboarding Process Improvement
+## 1. Purpose
 
-The application lifecycle shows how an application moves from submission to completion.
+This diagram shows the current application handling process based on the simulated case study.
 
-The sales pipeline is included for context, but this project focuses mainly on the onboarding process.
+## 2. Current Process
 
-## 1. Sales Pipeline
+```mermaid
+flowchart TD
+    A([Application Received]) --> B[Employee Reviews Application]
+    B --> C{Is Information Missing?}
+    C -- Yes --> D[Employee Contacts Customer]
+    D --> E[Application Stored in Shared Folder]
+    E --> F[Employee Tracks Application in Spreadsheet]
+    C -- No --> G[Employee Continues Processing]
+    F --> G
+    G --> H[Application Reaches an Outcome]
+```
 
-| Status | Meaning |
-|---|---|
-| New Prospect | A potential customer has been identified. |
-| Contacted | The prospect has been contacted. |
-| Application Started | The prospect has started an application. |
-| Application Submitted | The application has been submitted. |
-| Sale Lost | The prospect does not continue with the sale. |
+## 3. Current Process Issues
 
-## 2. Customer Onboarding
+- Employees use separate spreadsheets to track applications.
+- Customer communication takes place through email.
+- Applications waiting for information are stored in a shared folder.
+- Employees manage their own application lists.
+- Supervisors have limited visibility into pending and overdue applications.
+- There is no consistent escalation process.
 
-| Status | Meaning |
-|---|---|
-| Application Received | The application has been received. |
-| Under Review | An employee is reviewing the application. |
-| Awaiting Customer Information | More information is needed from the customer. |
-| Ready for Decision | The required information has been received and the application is ready for a decision. |
-| Approved | The application has been approved. |
-| Declined | The application has been declined. |
-| Customer Activated | The required onboarding steps are complete and the customer is active. |
+## 4. Process Limitations
 
-## 3. Other Possible Outcomes
+The current process makes it difficult to see the status of all applications, identify delays early, and monitor follow-up activity.
 
-| Status | Meaning |
-|---|---|
-| Withdrawn | The customer decides not to continue. |
-| Closed — No Response | The application is closed after the customer does not respond to requests for information. |
+## 5. Project Note
 
-These outcomes still need to be confirmed.
-
-## 4. Additional Tracking Fields
-
-Priority, SLA status, and follow-up status should be tracked separately from the main application status.
-
-### Priority
-
-| Value | Meaning |
-|---|---|
-| High | Needs urgent attention. |
-| Medium | Normal processing priority. |
-| Low | Does not currently need special attention. |
-
-### SLA Status
-
-| Value | Meaning |
-|---|---|
-| Within Target | Still within the processing target. |
-| At Risk | May exceed the processing target. |
-| Overdue | Has exceeded the processing target. |
-
-### Follow-Up Status
-
-| Value | Meaning |
-|---|---|
-| Not Required | No follow-up is needed. |
-| Pending | Follow-up is needed. |
-| Completed | Follow-up has been completed. |
-
-## 5. Example Application Flow
-
-Application Received → Under Review → Awaiting Customer Information → Under Review → Ready for Decision → Approved → Customer Activated
-
-An application may also be declined or closed if the customer does not continue.
-
-## 6. Questions to Confirm
-
-- Does the three-business-day target stop while waiting for customer information?
-- How many times should employees contact customers?
-- When should an application be considered overdue?
-- Who decides which applications are high priority?
-- What steps must be completed before a customer becomes active?
-
-*Note: This is a proposed lifecycle for a fictional portfolio exercise. The statuses and rules require stakeholder validation.*
+Atlantic Shield Insurance is a fictional company used for this portfolio exercise. The process is based on simulated business findings and may need further validation.
