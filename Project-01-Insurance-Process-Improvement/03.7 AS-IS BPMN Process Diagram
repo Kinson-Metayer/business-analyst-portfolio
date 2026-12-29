@@ -1,0 +1,151 @@
+# AS-IS BPMN Process Diagram 
+
+ 
+
+**Project:** Insurance Customer Onboarding Process Improvement 
+
+ 
+
+**Company:** Atlantic Shield Insurance (Fictional) 
+
+ 
+
+**Role:** Business Analyst (portfolio project) 
+
+ 
+
+## Purpose and Scope 
+
+ 
+
+This model shows how new customer applications are handled today, from receipt to outcome, to identify delays and guide a future-state (TO-BE) design. Underwriting, pricing, and policy issuance are out of scope. 
+
+ 
+
+## Current Application Process 
+
+ 
+
+Swimlanes show who performs each step. Dotted arrows show emails exchanged with the customer. 
+
+ 
+
+```mermaid 
+
+flowchart TD 
+
+subgraph CUST[Customer] 
+
+A((Application Submitted)) 
+
+J(Customer Replies with Missing Information) 
+
+end 
+
+ 
+
+subgraph EMP[Onboarding Employee] 
+
+B(Review Application) 
+
+C{Is Information Missing?} 
+
+D(Email Customer to Request Information) 
+
+E(Save Application to Shared Folder) 
+
+F(Log Status in Personal Spreadsheet) 
+
+K(Wait for Customer Reply) 
+
+G(Continue Processing Application) 
+
+H((Application Outcome Reached)) 
+
+end 
+
+ 
+
+A --> B 
+
+B --> C 
+
+C -->|Yes| D 
+
+D -.->|Email request| J 
+
+D --> E 
+
+E --> F 
+
+F --> K 
+
+J -.->|Email reply| K 
+
+K --> B 
+
+C -->|No| G 
+
+G --> H 
+
+``` 
+
+ 
+
+## BPMN Symbol Guide 
+
+ 
+
+| BPMN Symbol | Meaning | Mermaid Syntax Used | 
+
+|---|---|---| 
+
+| Circle | Start or end event | `((Text))` | 
+
+| Rounded rectangle | Task or activity | `(Text)` | 
+
+| Diamond | Gateway or decision | `{Text}` | 
+
+| Solid arrow | Sequence flow (order of steps) | `-->` | 
+
+| Dotted arrow | Message flow (communication between participants) | `-.->` | 
+
+| Lane (labeled box) | Participant or role responsible for the steps | `subgraph` | 
+
+ 
+
+## Pain Points and Observations 
+
+ 
+
+| # | Observation | Business Impact | 
+
+|---|---|---| 
+
+| 1 | Employees track applications in separate personal spreadsheets. | No single source of truth; status is inconsistent and hard to report on. | 
+
+| 2 | Customer follow-up happens through individual email inboxes. | Requests can be missed or delayed, and history is lost if an employee is unavailable. | 
+
+| 3 | Incomplete applications are stored in a shared folder. | Files are hard to find, and it is unclear who owns each application. | 
+
+| 4 | Supervisors have limited visibility into application progress. | Bottlenecks and aging applications are not identified early. | 
+
+ 
+
+## Next Steps 
+
+ 
+
+- Gather baseline metrics, such as processing time and the rate of incomplete applications. 
+
+- Design a TO-BE process with central tracking and a standard completeness checklist. 
+
+- Document requirements and user stories for the proposed solution. 
+
+ 
+
+## Project Note 
+
+ 
+
+Atlantic Shield Insurance is a fictional company, and all findings are simulated for portfolio purposes. This is a simplified, BPMN-style flowchart created with Mermaid. It is not a validated BPMN 2.0 model.
