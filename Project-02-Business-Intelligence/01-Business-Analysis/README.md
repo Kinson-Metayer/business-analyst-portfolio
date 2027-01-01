@@ -1,43 +1,98 @@
-# Project 2: Business Intelligence and Data Analysis
+# Atlantic Shield Insurance — Business Intelligence & Performance Analytics
 
 ## Project Overview
 
-This project demonstrates how business data can be analyzed and presented to support better business decisions.
+This portfolio project demonstrates the application of business analysis, SQL, cloud-based data analytics, and business intelligence to insurance operations.
 
-The work includes reviewing business needs, preparing a dataset, writing SQL queries, identifying business findings, and developing a Power BI dashboard.
+Atlantic Shield Insurance is a fictional property and casualty insurance company offering Auto, Home, and Renters insurance. All project data is synthetic.
 
-## Project Objectives
+## Business Objectives
 
-- Understand the business questions that need to be answered.
-- Analyze data to identify trends and patterns.
-- Use SQL to retrieve and summarize information.
-- Translate data findings into useful business insights.
-- Present results through a Power BI dashboard.
+- Monitor insurance application volume.
+- Measure application conversion rates.
+- Evaluate agent sales performance.
+- Analyze application processing efficiency.
+- Identify common reasons for non-conversion.
+- Provide actionable business recommendations.
 
-## Business Analysis and Deliverables
+## Technologies Used
 
-| Area | Deliverable |
+- Google Cloud Platform (GCP)
+- Google BigQuery
+- SQL
+- Power BI Desktop
+- DAX
+- DirectQuery
+- CSV
+- GitHub
+
+## Solution Architecture
+
+Synthetic Dataset → Google BigQuery → SQL Analysis → Power BI → Business Insights
+
+## Project Deliverables
+
+| Deliverable | Documentation |
 |---|---|
-| Business Analysis | Business questions and analysis |
-| Data | Dataset used for analysis |
-| SQL | SQL queries for data analysis |
-| Business Findings | Summary of findings and insights |
-| Visualization | Power BI dashboard |
+| Business Questions | [View](Business-Questions.md) |
+| Data Requirements | [View](Data-Requirements.md) |
+| Synthetic Dataset | [View](Dataset/) |
+| Monthly Application Volume | [View](01-Monthly-Application-Volume.md) |
+| Application Conversion Rate | [View](02-Application-Conversion-Rate.md) |
+| Agent Sales Performance | [View](03-Agent-Sales-Performance.md) |
+| Application Processing Time | [View](04-Application-Processing-Time.md) |
+| Non-Conversion Reasons | [View](05-Non-Conversion-Reasons.md) |
+| Business Findings | [View](Business-Findings.md) |
+| Power BI Dashboard | [View](PowerBI-Dashboard/) |
 
-## Tools and Skills Demonstrated
+## Dashboard Preview
 
-- Business analysis
-- SQL querying
-- Data analysis
-- Business intelligence
-- Power BI dashboard development
-- Data visualization
-- Communicating business findings
+![Insurance Performance Dashboard](PowerBI-Dashboard/Atlantic-Shield-Insurance-Dashboard.png)
+
+## Key Findings
+
+| Business Metric | Result |
+|---|---:|
+| Total Applications | 500 |
+| Policies Issued | 284 |
+| Application Conversion Rate | 56.8% |
+| Average Processing Days | 9.41 |
+| Declined and Withdrawn Applications | 171 |
+| Pending Applications | 45 |
+
+Insufficient information and unmet eligibility criteria accounted for 39.76% of documented non-conversions.
+
+## Skills Demonstrated
+
+- Business requirements analysis
+- Business question development
+- Data requirements definition
+- Cloud database configuration
+- SQL querying and aggregation
+- Data analysis and interpretation
+- KPI development
+- DAX calculations
+- Dashboard development
+- Data validation
+- Business recommendations
+- Technical documentation
+
+## Business Recommendations
+
+- Improve application information collection.
+- Review eligibility screening procedures.
+- Investigate differences in agent performance.
+- Monitor application processing times.
+- Establish recurring performance reporting.
+
+## Project Limitations
+
+- All data and business scenarios are fictional.
+- Recommendations have not been implemented or measured.
+- Some dashboard filtering interactions require further refinement.
+- Interactive Power BI access requires appropriate BigQuery connectivity.
 
 ## Project Status
 
-The project is organized into business analysis, dataset, SQL queries, business findings, and Power BI dashboard sections.
+Core deliverables completed. Advanced dashboard interaction refinement deferred.
 
-## Important Note
-
-This project is for portfolio and professional development purposes. Business findings should be based on the analysis documented in the project.
