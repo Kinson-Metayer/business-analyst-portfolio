@@ -47,7 +47,9 @@ Synthetic Dataset → Google BigQuery → SQL Analysis → Power BI → Business
 
 ## Dashboard Preview
 
-![Insurance Performance Dashboard](PowerBI-Dashboard/Atlantic-Shield-Insurance-Dashboard.png)
+## Dashboard Preview
+
+![Insurance Performance Dashboard](Atlantic-Shield-Insurance-Dashboard.png)
 
 ## Key Findings
 
