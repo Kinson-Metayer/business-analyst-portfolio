@@ -1,5 +1,9 @@
 # Atlantic Shield Insurance — Customer Lookup Application
+## Application Preview
 
+![CRM Customer Lookup Application](Application-Screenshot.png)
+
+The application retrieves customer information from a simulated CRM REST API and automatically populates the customer information fields.
 ## Overview
 
 A functional web application demonstrating CRM integration using a REST API.
