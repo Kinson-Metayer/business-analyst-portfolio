@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlantic Shield Insurance - Customer Lookup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Atlantic Shield Insurance</h1>
+        <p>CRM Customer Lookup System</p>
+    </header>
+
+    <main class="container">
+
+        <section class="search-section">
+            <h2>Customer Search</h2>
+
+            <label for="customerId">Customer ID</label>
+            <input type="number" id="customerId"
+                   placeholder="Enter Customer ID" min="1">
+
+            <button id="searchBtn">Search Customer</button>
+
+            <p id="message" role="status"></p>
+        </section>
+
+        <section class="customer-section">
+            <h2>Customer Information</h2>
+
+            <label for="customerName">Customer Name</label>
+            <input type="text" id="customerName" readonly>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" readonly>
+
+            <label for="phone">Phone Number</label>
+            <input type="text" id="phone" readonly>
+
+            <label for="street">Street Address</label>
+            <input type="text" id="street" readonly>
+
+            <label for="city">City</label>
+            <input type="text" id="city" readonly>
+
+            <label for="zipcode">Postal Code</label>
+            <input type="text" id="zipcode" readonly>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Atlantic Shield Insurance | CRM Integration Demo</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
