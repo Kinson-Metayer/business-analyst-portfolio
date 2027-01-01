@@ -1,7 +1,11 @@
 # Project 3: CRM Integration and Systems Analysis
 
 ## Project Overview
+## Application Preview
 
+![CRM Customer Lookup Application](Application-Screenshot.png)
+
+The application retrieves customer information from a simulated CRM REST API and automatically populates the customer information fields.
 This project explores how a CRM system can exchange information with an external application through an API.
 
 The focus is on understanding integration requirements, documenting API behavior, defining business rules, and planning tests to validate data exchange between systems.
