@@ -3,8 +3,6 @@
 ## Project Overview
 ## Application Preview
 
-![CRM Customer Lookup Application](Application-Screenshot.png)
-
 The application retrieves customer information from a simulated CRM REST API and automatically populates the customer information fields.
 This project explores how a CRM system can exchange information with an external application through an API.
 
