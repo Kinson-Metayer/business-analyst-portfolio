@@ -1,0 +1,74 @@
+# Atlantic Shield Insurance — Performance Dashboard 2026
+
+## Project Overview
+
+An interactive business intelligence dashboard developed to analyze insurance application volume, conversion rates, agent performance, processing efficiency, and non-conversion reasons.
+
+Atlantic Shield Insurance is a fictional insurance company. All data used in this project is synthetic.
+
+## Dashboard Preview
+
+![Atlantic Shield Insurance Dashboard](Atlantic-Shield-Insurance-Dashboard.png)
+
+## Technologies Used
+
+- Google Cloud Platform (GCP)
+- Google BigQuery
+- SQL
+- Power BI Desktop
+- Power Query
+- DAX
+- DirectQuery
+- GitHub
+
+## Solution Architecture
+
+Synthetic CSV Dataset → BigQuery Table → SQL View → Power BI DirectQuery → Interactive Dashboard
+
+## Key Performance Indicators
+
+| Metric | Result |
+|---|---:|
+| Total Applications | 500 |
+| Policies Issued | 284 |
+| Application Conversion Rate | 56.8% |
+| Average Processing Days | 9.41 |
+| Non-Conversions | 171 |
+
+## Business Analysis
+
+The dashboard provides insights into:
+
+- Monthly application volume
+- Application conversion rates
+- Agent sales performance
+- Application processing time by product
+- Application non-conversion reasons
+- Application status distribution
+
+## Technical Implementation
+
+- Configured a Google BigQuery database and imported synthetic insurance data.
+- Developed SQL queries to answer five business questions.
+- Created a SQL view containing calculated month and processing time fields.
+- Connected Power BI to BigQuery using DirectQuery.
+- Developed reusable DAX measures for business KPIs.
+- Created interactive charts, KPI cards, and product filtering.
+- Compared dashboard results against BigQuery SQL results.
+- Identified and investigated filter-context and visual interaction issues.
+
+## Business Value
+
+The dashboard demonstrates how insurance operations could use business intelligence to monitor performance, identify processing inefficiencies, evaluate agent productivity, and investigate application non-conversion trends.
+
+## Known Limitations
+
+- The dataset is synthetic and does not represent actual insurance operations.
+- Some visual filtering interactions require further refinement.
+- Interactive access to the Power BI report requires appropriate BigQuery connectivity and permissions.
+- The dashboard screenshot is provided for reviewers without database access.
+
+## Project Files
+
+- [Power BI Report](Atlantic-Shield-Insurance-Performance-Dashboard.pbix)
+- [Dashboard Screenshot](Atlantic-Shield-Insurance-Dashboard.png)
