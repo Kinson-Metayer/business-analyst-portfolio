@@ -1,1 +1,131 @@
 
+# Business and Functional Requirements
+
+## Project
+Atlantic Shield Insurance — Application Tracking System
+
+## 1. Business Problem
+
+Insurance agents need a centralized application to manage
+insurance applications, track their progress, retrieve
+customer information and monitor operational activity.
+
+## 2. Stakeholders
+
+| Stakeholder | Business Need |
+|---|---|
+| Insurance Agent | Create, retrieve and update applications |
+| Operations Manager | Monitor application activity and performance |
+| Business Analyst | Define requirements and validate functionality |
+| Development Team | Implement application functionality |
+| QA Team | Test business rules and system behavior |
+
+## 3. Business Requirements
+
+| ID | Business Requirement |
+|---|---|
+| BR-01 | Centralize insurance application records |
+| BR-02 | Improve visibility into application statuses |
+| BR-03 | Reduce manual customer data entry |
+| BR-04 | Maintain accurate application and customer records |
+| BR-05 | Provide operational dashboard metrics |
+| BR-06 | Preserve historical records through soft deletion |
+| BR-07 | Enforce consistent application business rules |
+| BR-08 | Prevent duplicate CRM customer records |
+
+## 4. Functional Requirements
+
+| ID | Functional Requirement |
+|---|---|
+| FR-01 | The system shall retrieve non-deleted applications |
+| FR-02 | The system shall retrieve an individual application |
+| FR-03 | The system shall allow users to create applications |
+| FR-04 | The system shall allow valid application status updates |
+| FR-05 | The system shall allow eligible applications to be soft-deleted |
+| FR-06 | The system shall support application search and status filtering |
+| FR-07 | The system shall display application dashboard metrics |
+| FR-08 | The system shall retrieve customer and agent records |
+| FR-09 | The system shall retrieve customer information from a simulated CRM |
+| FR-10 | The system shall import CRM customers into the local database |
+| FR-11 | The system shall prevent duplicate CRM customer imports |
+| FR-12 | The system shall validate required application information |
+| FR-13 | The system shall return appropriate HTTP status codes and messages |
+
+## 5. Business Rules
+
+| ID | Business Rule |
+|---|---|
+| RULE-01 | A valid customer ID is required |
+| RULE-02 | A valid agent ID is required |
+| RULE-03 | Product types are limited to Auto, Home and Renters |
+| RULE-04 | Premium amounts cannot be negative |
+| RULE-05 | A lead type is required |
+| RULE-06 | Status changes must follow allowed transitions |
+| RULE-07 | Follow-up status requires a valid follow-up date |
+| RULE-08 | Denied and withdrawn applications require a reason |
+| RULE-09 | Policy issuance requires a valid policy issue date |
+| RULE-10 | A deletion reason is required |
+| RULE-11 | Issued applications cannot be deleted |
+| RULE-12 | Soft-deleted applications cannot be updated |
+| RULE-13 | CRM customer IDs must be unique when assigned |
+
+## 6. Non-Functional Requirements
+
+| ID | Requirement | Status |
+|---|---|---|
+| NFR-01 | Provide a readable application interface | Implemented |
+| NFR-02 | Preserve application records in the database | Implemented |
+| NFR-03 | Handle external CRM request timeouts | Implemented |
+| NFR-04 | Provide application authentication | Future enhancement |
+| NFR-05 | Provide role-based access control | Future enhancement |
+| NFR-06 | Validate application performance under load | Future enhancement |
+
+## 7. Example Acceptance Criteria
+
+### FR-03 — Create Application
+
+Given a valid customer, agent and application information,
+
+When the user submits a new application,
+
+Then the system shall create the record and return
+HTTP 201 Created.
+
+### FR-05 — Soft Delete Application
+
+Given an eligible application and a deletion reason,
+
+When the user submits a deletion request,
+
+Then the system shall mark the application as deleted,
+retain the database record and exclude it from the
+non-deleted application list.
+
+### FR-11 — Prevent Duplicate CRM Imports
+
+Given a CRM customer that has already been imported,
+
+When the user attempts to import the same customer,
+
+Then the system shall reject the duplicate request
+and return HTTP 409 Conflict.
+
+## 8. Requirements Traceability Example
+
+| Business Requirement | Functional Requirement | Validation Method |
+|---|---|---|
+| BR-01 | FR-01, FR-02, FR-03 | API and database testing |
+| BR-02 | FR-04, FR-06 | Functional testing |
+| BR-03 | FR-09, FR-10 | Integration testing |
+| BR-05 | FR-07 | Browser validation |
+| BR-06 | FR-05 | SQL and API testing |
+| BR-08 | FR-11 | Duplicate import testing |
+
+## 9. Project Scope
+
+This document describes a functional local portfolio
+application using fictional business scenarios and
+synthetic or simulated data.
+
+Production deployment, authentication, enterprise
+security and load testing remain outside the current scope.
