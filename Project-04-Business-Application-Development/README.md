@@ -1,114 +1,131 @@
-# Project 04 — Business Application Development
+## HTML and CSS Interface
 
-## Atlantic Shield Insurance
-### Full Stack Insurance Application Tracking System
+## Project
+Atlantic Shield Insurance — Application Tracking System
 
-AI assistance was used to generate HTML, CSS, JavaScript,
-backend code and SQL queries.
+## 1. Objective
 
-My responsibilities included:
+Develop a structured and readable user interface that
+allows insurance agents to manage applications and
+monitor application activity.
 
-- Defining business requirements and business rules.
-- Implementing generated code in the development environment.
-- Configuring the application and database connectivity.
-- Connecting system components.
-- Executing API requests and SQL queries.
-- Troubleshooting application errors.
-- Testing and validating functionality.
-- Documenting technical processes and business requirements.
+## 2. Frontend File Structure
 
-The objective was to develop practical systems analysis
-and technical business analysis skills, rather than
-demonstrate independent software engineering proficiency.
-
-## Project Overview
-
-This project demonstrates how business requirements can be
-translated into a functional full-stack business application.
-
-Atlantic Shield Insurance is a fictional insurance company
-created for this personal portfolio.
-
-The application was developed through guided hands-on learning
-to demonstrate business analysis, systems integration,
-database connectivity, application development and testing.
-
-## Business Problem
-
-Insurance agents require a centralized solution to manage
-insurance applications, track statuses, retrieve customer
-information and monitor application activity.
-
-## Business Objectives
-
-- Centralize insurance application records.
-- Improve application tracking and operational visibility.
-- Reduce manual customer data entry.
-- Enforce application business rules.
-- Maintain database integrity.
-- Support operational reporting.
-
-## Application Features
-
-- Application dashboard and KPI monitoring
-- Application creation and retrieval
-- Application status management
-- Search and filtering
-- Soft deletion
-- CRM customer lookup and import
-- Duplicate customer prevention
-- Input validation and error handling
-
-## Technologies
-
-| Technology | Purpose |
-|---|---|
-| HTML and CSS | User interface |
-| JavaScript | Frontend functionality |
-| Node.js | Backend runtime |
-| Express.js | REST API endpoints |
-| SQLite | Relational database |
-| SQL | Data retrieval and validation |
-| Postman | API testing |
-| JSON | Data exchange |
-| JSONPlaceholder | Simulated CRM service |
-| Visual Studio Code | Development environment |
-
-## System Architecture
-
-```mermaid
-flowchart TD
-    A[User Interface] --> B[Node.js and Express Backend]
-    B --> C[SQLite Database]
-    B --> D[Simulated External CRM API]
+```text
+public/
+├── index.html
+├── style.css
+└── script.js
 ```
 
-## Skills Demonstrated
+| File | Responsibility |
+|---|---|
+| index.html | Defines the application interface structure |
+| style.css | Controls appearance, layout and formatting |
+| script.js | Controls interactions and API communication |
 
-- Business requirements analysis
-- Functional requirements
-- Systems analysis
-- Application architecture
-- Data mapping
-- SQL and database connectivity
-- REST API integration
-- Business rule validation
-- Functional and integration testing
-- Technical troubleshooting
+## 3. HTML Interface Components
 
-## Project Status
+| Component | Description |
+|---|---|
+| Header | Displays company and application name |
+| Dashboard | Displays application KPI cards |
+| CRM Lookup | Allows users to search for external customers |
+| Search Input | Allows users to locate applications |
+| Status Filter | Filters application records by status |
+| Application Table | Displays insurance application records |
+| New Application Form | Collects new application information |
+| Update Form | Supports application status changes |
+| Delete Dialog | Collects deletion reasons and confirmation |
+| Status Messages | Displays success and error messages |
 
-Functional local application — core features implemented
-and manually tested.
+## 4. HTML Implementation Example
 
-The project uses fictional business scenarios and synthetic
-or simulated data.
+The following code from the application connects
+dashboard elements to JavaScript through element IDs.
 
-Production deployment, authentication, enterprise security
-and performance testing remain outside the current scope.
+```html
+<div class="card">
+    <h3>Active Applications</h3>
+    <p id="totalApplications">0</p>
+</div>
 
-## Author
+<div class="card">
+    <h3>Policies Issued</h3>
+    <p id="issuedApplications">0</p>
+</div>
+```
 
-Kinson Metayer
+JavaScript updates these elements after retrieving
+application data from the backend.
 
-MBA | UCF Full Stack Web Development Certificate
+## 5. CSS Design
+
+CSS was used to provide consistent styling across
+the application interface.
+
+| Design Element | Purpose |
+|---|---|
+| Header styling | Establish application identity |
+| Dashboard cards | Separate and highlight KPI metrics |
+| Table styling | Improve record readability |
+| Button styling | Differentiate available actions |
+| Dialog styling | Present focused application forms |
+| Responsive layout | Adjust selected interface components to screen size |
+| Message styling | Communicate success and error conditions |
+
+## 6. Frontend Integration
+
+The Express server makes the frontend files available
+through the public directory.
+
+```javascript
+app.use(express.static(__dirname + "/public"));
+```
+
+Users access the application through:
+
+http://localhost:3000
+
+The browser loads the HTML, CSS and JavaScript files
+from the backend server.
+
+## 7. Requirements Traceability
+
+| Functional Requirement | Interface Component |
+|---|---|
+| FR-01 — Retrieve applications | Application table |
+| FR-03 — Create application | New application form |
+| FR-04 — Update status | Update dialog |
+| FR-05 — Soft delete | Delete dialog |
+| FR-06 — Search and filter | Search input and status dropdown |
+| FR-07 — Dashboard metrics | Dashboard cards |
+| FR-09 — CRM lookup | CRM search form |
+| FR-10 — CRM import | Import customer button |
+
+## 8. Skills Demonstrated
+
+- HTML fundamentals
+- CSS styling
+- User interface design
+- Frontend file organization
+- Requirements translation
+- Frontend and backend connectivity
+- Application usability
+
+## 9. Business Interpretation
+
+A structured application interface helps users access
+system functionality, manage information and complete
+business processes consistently.
+
+The interface translates documented functional requirements
+into practical user interactions.
+
+## 10. Project Status
+
+The frontend interface has been implemented and manually
+tested in a local development environment.
+
+The frontend interface has been implemented and manually
+tested in a local development environment.
