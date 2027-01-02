@@ -1,1 +1,134 @@
 
+# UI Wireframes and Application Interface
+
+## Project
+Atlantic Shield Insurance — Application Tracking System
+
+## 1. Design Objective
+
+Develop a centralized, user-friendly interface that allows
+insurance agents to manage applications and provides
+management with operational visibility.
+
+## 2. Application Layout
+
+The application consists of four primary interface sections:
+
+### Application Header
+- Company name
+- Application title
+
+### Application Dashboard
+- Active applications (non-deleted records)
+- Policies issued
+- New applications
+- Reviewed applications
+
+### CRM Customer Lookup
+- CRM customer ID input
+- Search CRM button
+- Customer information display
+- Import customer button
+
+### Insurance Applications
+- New Application button
+- Application search field
+- Status filter
+- Application records table
+- Update and Delete buttons
+
+## 3. Conceptual Wireframe
+
+```text
++------------------------------------------------------+
+| Atlantic Shield Insurance                            |
+| Insurance Application Tracking System                |
++------------------------------------------------------+
+| APPLICATION DASHBOARD                                |
+|                                                      |
+| [Active] [Issued] [New] [Reviewed]                   |
++------------------------------------------------------+
+| CRM CUSTOMER LOOKUP                                  |
+| [Customer ID] [Search CRM]                           |
+| Customer Information                                 |
+| [Import Customer]                                    |
++------------------------------------------------------+
+| INSURANCE APPLICATIONS            [New Application]  |
+| [Search Applications]             [Status Filter]    |
+|                                                      |
+| ID | Customer | Agent | Product | Status | Actions   |
+|                                                      |
+|                                     [Update][Delete] |
++------------------------------------------------------+
+```
+
+## 4. User Interface Requirements
+
+| UI Component | Purpose | Requirement |
+|---|---|---|
+| Dashboard cards | Display application metrics | FR-07 |
+| Customer lookup | Retrieve external customer data | FR-09 |
+| Import button | Create local customer record | FR-10 |
+| New Application button | Create an insurance application | FR-03 |
+| Search field | Locate application records | FR-06 |
+| Status filter | Filter by application status | FR-06 |
+| Application table | Display non-deleted records | FR-01 |
+| Update button | Change application status | FR-04 |
+| Delete button | Soft-delete eligible records | FR-05 |
+
+## 5. Application Forms
+
+### New Application Form
+- Customer
+- Assigned agent
+- Product type
+- Lead type
+- Premium amount
+
+### Update Application Form
+- Customer
+- Current status
+- New status
+- Follow-up date when required
+- Non-conversion reason when required
+- Policy issue date when required
+
+### Delete Application Form
+- Application ID
+- Customer name
+- Required deletion reason
+- Confirmation and cancellation controls
+
+## 6. User Interface Business Rules
+
+- Required fields must be completed before submission.
+- Available status transitions depend on the current status.
+- Conditional fields appear when required by the new status.
+- Issued applications cannot be deleted through the interface.
+- Users receive success or error messages after requests.
+- Dashboard metrics refresh after successful application changes.
+
+## 7. Implementation
+
+The user interface was developed using HTML, CSS and JavaScript.
+
+The frontend communicates with backend REST APIs to retrieve
+and manage application and customer information.
+
+## 8. Skills Demonstrated
+
+- UI design
+- Requirements translation
+- Functional specifications
+- User interaction design
+- Business rule validation
+- Frontend and backend integration
+- Functional testing
+
+## 9. Project Status
+
+The application interface has been implemented and manually
+tested in a local development environment.
+
+The conceptual wireframe above documents the implemented
+layout and does not represent a production design.
