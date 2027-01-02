@@ -1,57 +1,96 @@
-Project 04 – Business Application Development
+# Project 04 — Business Application Development
 
-Project Overview
+## Atlantic Shield Insurance
+### Full Stack Insurance Application Tracking System
 
-This project demonstrates how business requirements can be translated into a functional business application using foundational full-stack development concepts.
+## Project Overview
 
-The project combines business analysis, application design, database concepts, front-end development, and software testing.
+This project demonstrates how business requirements can be
+translated into a functional full-stack business application.
 
-Project Objectives
+Atlantic Shield Insurance is a fictional insurance company
+created for this personal portfolio.
 
-Identify and document business requirements.
+The application was developed through guided hands-on learning
+to demonstrate business analysis, systems integration,
+database connectivity, application development and testing.
 
-Analyze business workflows and user needs.
+## Business Problem
 
-Design application functionality.
+Insurance agents require a centralized solution to manage
+insurance applications, track statuses, retrieve customer
+information and monitor application activity.
 
-Develop a user interface.
+## Business Objectives
 
-Understand database structures and data relationships.
+- Centralize insurance application records.
+- Improve application tracking and operational visibility.
+- Reduce manual customer data entry.
+- Enforce application business rules.
+- Maintain database integrity.
+- Support operational reporting.
 
-Apply JavaScript to application behavior.
+## Application Features
 
-Test and validate application functionality.
+- Application dashboard and KPI monitoring
+- Application creation and retrieval
+- Application status management
+- Search and filtering
+- Soft deletion
+- CRM customer lookup and import
+- Duplicate customer prevention
+- Input validation and error handling
 
-Technologies
+## Technologies
 
-HTML
+| Technology | Purpose |
+|---|---|
+| HTML and CSS | User interface |
+| JavaScript | Frontend functionality |
+| Node.js | Backend runtime |
+| Express.js | REST API endpoints |
+| SQLite | Relational database |
+| SQL | Data retrieval and validation |
+| Postman | API testing |
+| JSON | Data exchange |
+| JSONPlaceholder | Simulated CRM service |
+| Visual Studio Code | Development environment |
 
-CSS
+## System Architecture
 
-JavaScript
+```mermaid
+flowchart TD
+    A[User Interface] --> B[Node.js and Express Backend]
+    B --> C[SQLite Database]
+    B --> D[Simulated External CRM API]
+```
 
-SQL
+## Skills Demonstrated
 
-Database concepts
+- Business requirements analysis
+- Functional requirements
+- Systems analysis
+- Application architecture
+- Data mapping
+- SQL and database connectivity
+- REST API integration
+- Business rule validation
+- Functional and integration testing
+- Technical troubleshooting
 
-GitHub
+## Project Status
 
-Business Analysis Skills
+Functional local application — core features implemented
+and manually tested.
 
-Requirements analysis
+The project uses fictional business scenarios and synthetic
+or simulated data.
 
-Functional specifications
+Production deployment, authentication, enterprise security
+and performance testing remain outside the current scope.
 
-User stories
+## Author
 
-Process modeling
+Kinson Metayer
 
-Acceptance criteria
-
-Application testing
-
-Requirements validation
-
-Project Status
-
-Planned – This project will be developed as a portfolio case study.
+MBA | UCF Full Stack Web Development Certificate
