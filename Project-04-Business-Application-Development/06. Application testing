@@ -1,1 +1,92 @@
+# 06. Application Testing
 
+## Overview
+
+Application testing was conducted to validate business requirements, verify system connectivity, identify defects and confirm application functionality.
+
+## Functional Testing
+
+- Create new insurance applications.
+- Update application statuses.
+- Search and filter application records.
+- Verify dashboard calculations.
+- Delete eligible applications through soft deletion.
+- Prevent deletion of issued policies.
+- Retrieve and import external CRM customers.
+- Prevent duplicate customer imports.
+
+## API Testing
+
+Postman was used to validate REST API requests, responses and error handling.
+
+| Status Code | Test Scenario |
+|---|---|
+| 200 | Successful customer retrieval |
+| 201 | Successful customer import |
+| 400 | Invalid or missing CRM customer ID |
+| 404 | Customer not found |
+| 409 | Duplicate customer import |
+| 502 | Simulated external API communication failure |
+| 504 | Simulated external API timeout |
+
+## Database Validation
+
+SQL queries were executed to verify:
+
+- Successful application creation.
+- Application status changes.
+- Customer imports and data mapping.
+- Customer and application relationships.
+- Duplicate prevention.
+- Retention of soft-deleted records.
+
+## Troubleshooting
+
+Issues encountered during implementation included:
+
+- Server connection failures.
+- JavaScript functionality errors.
+- Disabled customer import buttons.
+- Duplicate application rendering code.
+
+These issues were investigated and corrected with AI-assisted troubleshooting guidance, followed by functional retesting.
+
+## Tools and Technologies
+
+- Postman
+- Visual Studio Code
+- PowerShell
+- SQL and SQLite
+- Browser testing
+- REST APIs
+
+## My Role and Contributions
+
+- Executed functional and API tests.
+- Compared expected and actual results.
+- Identified application defects.
+- Implemented guided corrective actions.
+- Executed database validation queries.
+- Retested application functionality.
+- Verified business rules and system connectivity.
+
+## AI-Assisted Development Disclosure
+
+AI assisted with generating test scenarios, SQL validation queries, code corrections and troubleshooting guidance.
+
+My role focused on executing tests, interpreting results, identifying issues and validating system functionality.
+
+## Skills Demonstrated
+
+- Functional testing
+- Integration testing
+- API testing
+- Regression testing fundamentals
+- Defect identification
+- Database validation
+- Requirements validation
+- Technical troubleshooting
+
+## Outcome
+
+Successfully validated the application's core workflows and demonstrated communication between the frontend, backend, SQLite database and simulated external CRM using synthetic data.
