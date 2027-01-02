@@ -1,129 +1,65 @@
+# 03. HTML and CSS Interface
 
-# HTML and CSS Interface
+## Overview
 
-## Project
-Atlantic Shield Insurance — Application Tracking System
+The frontend of the Atlantic Shield Insurance Application Tracking System provides a centralized interface for managing insurance applications and retrieving customer information from an external CRM.
 
-## 1. Objective
+## HTML — Application Structure
 
-Develop a structured and readable user interface that
-allows insurance agents to manage applications and
-monitor application activity.
+The `index.html` file defines:
 
-## 2. Frontend File Structure
+- Application dashboard and KPI cards.
+- Insurance application table.
+- Search and status filters.
+- CRM customer lookup and import.
+- Application creation, update and deletion forms.
 
-```text
-public/
-├── index.html
-├── style.css
-└── script.js
-```
+## CSS — Application Presentation
 
-| File | Responsibility |
-|---|---|
-| index.html | Defines the application interface structure |
-| style.css | Controls appearance, layout and formatting |
-| script.js | Controls interactions and API communication |
+The `style.css` file controls:
 
-## 3. HTML Interface Components
+- Page layout, colors and typography.
+- Dashboard cards and table formatting.
+- Buttons, forms and dialog boxes.
+- Responsive interface design.
 
-| Component | Description |
-|---|---|
-| Header | Displays company and application name |
-| Dashboard | Displays application KPI cards |
-| CRM Lookup | Allows users to search for external customers |
-| Search Input | Allows users to locate applications |
-| Status Filter | Filters application records by status |
-| Application Table | Displays insurance application records |
-| New Application Form | Collects new application information |
-| Update Form | Supports application status changes |
-| Delete Dialog | Collects deletion reasons and confirmation |
-| Status Messages | Displays success and error messages |
+## Tools and Technologies
 
-## 4. HTML Implementation Example
+- HTML5
+- CSS3
+- Visual Studio Code
+- Chrome Developer Tools
+- AI-assisted development
 
-The following code from the application connects
-dashboard elements to JavaScript through element IDs.
+## My Role and Contributions
 
-```html
-<div class="card">
-    <h3>Active Applications</h3>
-    <p id="totalApplications">0</p>
-</div>
+As a University of Central Florida Full Stack Web Development certificate holder, I used this project to reinforce my previous technical training through a practical business application.
 
-<div class="card">
-    <h3>Policies Issued</h3>
-    <p id="issuedApplications">0</p>
-</div>
-```
+My contributions included:
 
-JavaScript updates these elements after retrieving
-application data from the backend.
+- Navigating and managing application files in Visual Studio Code.
+- Implementing and modifying frontend code with AI assistance.
+- Connecting frontend components to application functionality.
+- Troubleshooting interface and implementation issues.
+- Validating application behavior against business requirements.
+- Understanding how frontend components communicate with backend services.
 
-## 5. CSS Design
+## AI-Assisted Development Disclosure
 
-CSS was used to provide consistent styling across
-the application interface.
+The HTML and CSS code was AI-generated.
 
-| Design Element | Purpose |
-|---|---|
-| Header styling | Establish application identity |
-| Dashboard cards | Separate and highlight KPI metrics |
-| Table styling | Improve record readability |
-| Button styling | Differentiate available actions |
-| Dialog styling | Present focused application forms |
-| Responsive layout | Adjust selected interface components to screen size |
-| Message styling | Communicate success and error conditions |
+The objective was to demonstrate my ability to work with code, navigate a development environment, understand application components and participate in technical solution delivery—not to claim independent software engineering proficiency.
 
-## 6. Frontend Integration
+## Skills Demonstrated
 
-The Express server makes the frontend files available
-through the public directory.
-
-```javascript
-app.use(express.static(__dirname + "/public"));
-```
-
-Users access the application through:
-
-http://localhost:3000
-
-The browser loads the HTML, CSS and JavaScript files
-from the backend server.
-
-## 7. Requirements Traceability
-
-| Functional Requirement | Interface Component |
-|---|---|
-| FR-01 — Retrieve applications | Application table |
-| FR-03 — Create application | New application form |
-| FR-04 — Update status | Update dialog |
-| FR-05 — Soft delete | Delete dialog |
-| FR-06 — Search and filter | Search input and status dropdown |
-| FR-07 — Dashboard metrics | Dashboard cards |
-| FR-09 — CRM lookup | CRM search form |
-| FR-10 — CRM import | Import customer button |
-
-## 8. Skills Demonstrated
-
-- HTML fundamentals
-- CSS styling
-- User interface design
-- Frontend file organization
+- Frontend development fundamentals
+- Visual Studio Code
 - Requirements translation
-- Frontend and backend connectivity
-- Application usability
+- User interface analysis
+- Technical troubleshooting
+- Application testing
+- AI-assisted implementation
 
-## 9. Business Interpretation
+## Outcome
 
-A structured application interface helps users access
-system functionality, manage information and complete
-business processes consistently.
-
-The interface translates documented functional requirements
-into practical user interactions.
-
-## 10. Project Status
-
-The frontend interface has been implemented and manually
-tested in a local development environment.
+A functional business application interface that reinforces my technical foundation and demonstrates my ability to work with frontend technologies from a Technical Business Analyst perspective.
