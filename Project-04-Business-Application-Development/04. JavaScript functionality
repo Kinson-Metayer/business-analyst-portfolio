@@ -1,1 +1,66 @@
+# 04. JavaScript Functionality
 
+## Overview
+
+JavaScript provides interactive functionality and connects the Atlantic Shield Insurance application interface to backend services and database operations.
+
+## Application Functionality
+
+The `public/script.js` file supports:
+
+- Retrieving and displaying insurance applications.
+- Calculating dashboard metrics.
+- Searching and filtering application records.
+- Creating new insurance applications.
+- Updating application statuses.
+- Processing application deletion requests.
+- Retrieving and importing CRM customer information.
+- Displaying success and error messages.
+
+## Frontend-to-Backend Communication
+
+JavaScript uses the Fetch API to communicate with the Node.js and Express backend through REST API endpoints.
+
+The backend processes requests, interacts with the database and returns responses in JSON format.
+
+## Tools and Technologies
+
+- JavaScript
+- Visual Studio Code
+- Fetch API
+- REST APIs
+- JSON
+- Node.js
+- Express.js
+
+## My Role and Contributions
+
+As a UCF Full Stack Web Development certificate holder, I used this project to reinforce my technical foundation through hands-on implementation.
+
+My contributions included:
+
+- Implementing and modifying JavaScript code with AI assistance.
+- Connecting frontend functionality to backend API endpoints.
+- Executing syntax validation commands.
+- Identifying and troubleshooting application issues with guidance.
+- Testing user interactions and validating application responses against business requirements.
+
+## AI-Assisted Development Disclosure
+
+The JavaScript code was AI-generated.
+
+The objective was to demonstrate my ability to work with code, understand application logic, connect system components, troubleshoot issues and validate functionality within a development environment.
+
+## Skills Demonstrated
+
+- JavaScript fundamentals
+- Systems integration
+- API communication
+- Business logic interpretation
+- Technical troubleshooting
+- Functional testing
+- Requirements validation
+
+## Outcome
+
+An interactive business application that demonstrates my practical exposure to JavaScript and frontend-to-backend communication from a Technical Business Analyst perspective.
