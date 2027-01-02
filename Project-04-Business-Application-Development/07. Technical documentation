@@ -1,1 +1,109 @@
+# 07. Technical Documentation
 
+## Overview
+
+The Atlantic Shield Insurance Application Tracking System demonstrates how multiple technology components can be connected to deliver a functional business solution.
+
+## System Architecture
+
+Browser / User Interface  
+↓  
+HTML, CSS and JavaScript  
+↓  
+REST API / HTTP Requests  
+↓  
+Node.js and Express.js Server  
+↓  
+SQLite Database and Simulated External CRM
+
+## Application Components
+
+| Component | Responsibility |
+|---|---|
+| HTML | Defines the application structure. |
+| CSS | Controls interface presentation. |
+| JavaScript | Manages user interactions and API requests. |
+| Node.js | Provides the server-side runtime environment. |
+| Express.js | Manages API routes and backend requests. |
+| SQLite | Stores and retrieves application data. |
+| JSONPlaceholder | Simulates an external CRM API. |
+| Postman | Supports API testing and validation. |
+
+## Application Files
+
+| File | Purpose |
+|---|---|
+| `public/index.html` | Frontend structure |
+| `public/style.css` | Frontend styling |
+| `public/script.js` | Frontend logic and API communication |
+| `server.js` | Backend server and API endpoints |
+| `database.js` | Database connection and table definitions |
+| `crm-service.js` | External CRM communication and data mapping |
+| `migrate-database.js` | Application database migration |
+| `migrate-crm.js` | CRM database migration |
+| `insurance.db` | SQLite database |
+
+## API Integration
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| GET | `/api/health` | Check server availability |
+| GET | `/api/applications` | Retrieve applications |
+| GET | `/api/customers` | Retrieve local customers |
+| GET | `/api/crm/customers/:id` | Retrieve external CRM customer |
+| POST | `/api/crm/customers/import` | Import CRM customer |
+
+The application also supports application creation, status updates and soft deletion through backend API operations.
+
+## Business Rules
+
+- Prevent duplicate CRM customer imports.
+- Protect issued policies from deletion.
+- Retain deleted application records for historical reference.
+- Enforce application status transition rules.
+- Validate required application information.
+- Return appropriate success and error messages.
+
+## My Role and Contributions
+
+As a UCF Full Stack Web Development certificate holder, I used this project to reinforce my technical training through practical implementation.
+
+My contributions included:
+
+- Configuring the local development environment.
+- Working with frontend and backend code in Visual Studio Code.
+- Connecting application components with AI assistance.
+- Establishing database and API connectivity.
+- Executing terminal commands and SQL queries.
+- Testing system communication through Postman.
+- Troubleshooting implementation issues with AI assistance.
+- Validating functionality against business requirements.
+
+## AI-Assisted Development Disclosure
+
+AI generated the frontend code, backend code, database scripts and SQL queries. AI also provided technical guidance, documentation and troubleshooting assistance.
+
+My objective was to demonstrate my ability to work within a development environment, understand technical architecture, connect systems, execute tests and validate business solutions.
+
+This project represents guided, hands-on technical experience rather than independent software engineering proficiency.
+
+## Skills Demonstrated
+
+- Systems analysis
+- Application architecture fundamentals
+- Frontend and backend concepts
+- REST API integration
+- Database connectivity
+- Data mapping
+- Technical documentation
+- Integration testing
+- Technical troubleshooting
+- Requirements validation
+
+## Outcome
+
+A functional, locally hosted insurance application demonstrating the integration of frontend technologies, backend services, a relational database and a simulated external CRM.
+
+The project reinforces my ability to bridge business requirements and technology solutions as an aspiring Technical Business Analyst.
+
+All application data is synthetic and unrelated to employer systems.
