@@ -3,6 +3,24 @@
 ## Atlantic Shield Insurance
 ### Full Stack Insurance Application Tracking System
 
+AI assistance was used to generate HTML, CSS, JavaScript,
+backend code and SQL queries.
+
+My responsibilities included:
+
+- Defining business requirements and business rules.
+- Implementing generated code in the development environment.
+- Configuring the application and database connectivity.
+- Connecting system components.
+- Executing API requests and SQL queries.
+- Troubleshooting application errors.
+- Testing and validating functionality.
+- Documenting technical processes and business requirements.
+
+The objective was to develop practical systems analysis
+and technical business analysis skills, rather than
+demonstrate independent software engineering proficiency.
+
 ## Project Overview
 
 This project demonstrates how business requirements can be
