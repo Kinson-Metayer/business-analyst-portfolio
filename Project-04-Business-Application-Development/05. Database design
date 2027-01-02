@@ -1,1 +1,69 @@
 
+# 05. Database Design
+
+## Overview
+
+The Atlantic Shield Insurance Application Tracking System uses SQLite to store, retrieve and manage insurance application records, customer information and agent details.
+
+## Database Structure
+
+| Table | Purpose |
+|---|---|
+| Customers | Stores customer information and external CRM identifiers. |
+| Agents | Stores insurance agent information. |
+| Applications | Stores application details, statuses, premiums and decision dates. |
+
+## Database Relationships
+
+- One customer can have multiple insurance applications.
+- One agent can manage multiple applications.
+- Applications reference customers and agents through their respective IDs.
+- A unique CRM customer identifier helps prevent duplicate customer imports.
+
+## Database Functionality
+
+- Create and retrieve application records.
+- Update application statuses.
+- Import CRM customer information.
+- Prevent duplicate CRM customer imports.
+- Retain deleted records through soft deletion.
+- Validate application data using SQL queries.
+
+## Tools and Technologies
+
+- SQLite
+- SQL
+- Node.js
+- Better-SQLite3
+- Visual Studio Code
+- PowerShell
+
+## My Role and Contributions
+
+- Established database connectivity within the application.
+- Implemented AI-generated database schemas and migration scripts.
+- Executed SQL queries to retrieve and validate records.
+- Tested database relationships and duplicate prevention.
+- Verified that application updates and CRM imports were saved correctly.
+- Troubleshot database-related issues with AI assistance.
+
+## AI-Assisted Development Disclosure
+
+The database code, SQL queries and migration scripts were AI-generated.
+
+As a UCF Full Stack Web Development certificate holder, my objective was to reinforce my technical foundation and demonstrate my ability to work with databases, execute SQL queries, understand data relationships and validate system functionality.
+
+## Skills Demonstrated
+
+- Relational database fundamentals
+- SQL query execution
+- Primary and foreign keys
+- Data mapping
+- Database connectivity
+- Data integrity
+- Database migration
+- Data validation
+
+## Outcome
+
+A functional relational database connected to the application backend, supporting insurance application management and external CRM integration using synthetic data.
